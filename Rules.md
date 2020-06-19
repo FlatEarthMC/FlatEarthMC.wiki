@@ -36,3 +36,13 @@ If you do not know whether a modification would be allowed or not, please contac
 
 ## Land Claiming
 1. You may not claim land solely for the purpose of blocking another town's expansion.
+
+# Chat Rules
+1. Swearing is ok, however be aware this server also contains young people, so be aware of your community and try not to overswear.
+2. Use common sense, even if it isn't listed in the rules, if it seems that you shouldn't do it, don't.
+3. Don't advertise anything that ISN'T related to this discord/server.
+4. Don't be racist, sexist, homophobic or anything that can offend a certain group of people. This includes saying racial slurs.
+5. Don't harass any person or staff member.
+6. Don't DM a staff member for support unless required. Open a ticket for help.
+7. Please keep chat clean, don't spam and make sure your messages are in the appropriate channel.
+8. Don't earrape/spam in our voicechats & chats. This can be very annoying so don't do it.
