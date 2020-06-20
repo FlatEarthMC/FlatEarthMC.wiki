@@ -1,0 +1,1 @@
+Our audio client can be joined by doing `/audio`. By doing this, you can listen to server radio and music/phrases being said by speaker. The server recommends you have this on at all times.
