@@ -15,6 +15,7 @@ If you think you have been falsely banned or want to get unbanned, either open a
 2. No griefing/destroying of road networks that are unclaimed, unless they span a short distance (100 blocks or lower)
 3. No scamming people.
 4. During all situations, you cannot grief a town. This includes war  & other griefing methods (lavacasting, bedtrapping, etc.)
+5. No mass griefing of wilderness/enviroment.
 ## Client-side
 1. No avoiding a mute/ban on an alternate account or to get extra town claims.  
 2. No use of unauthorized clientside modifications, that enhance your gameplay unfairly, or use of exploits. The following are **exempt**.
