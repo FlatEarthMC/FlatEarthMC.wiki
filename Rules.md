@@ -38,6 +38,7 @@ If you do not know whether a modification would be allowed or not, please contac
 
 ## Land Claiming
 1. You may not claim land solely for the purpose of blocking another town's expansion.
+2. You may not directly border another town without permission, unless the other town's mainland size is greater then 300 chunks.
 
 # Chat Rules
 1. Swearing is ok, however be aware this server also contains young people, so be aware of your community and try not to overswear.
